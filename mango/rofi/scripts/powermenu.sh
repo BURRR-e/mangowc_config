@@ -14,7 +14,7 @@ selected_option=$(echo -e "$options" | rofi -dmenu -i -p "Power" -config ~/.conf
 # Esegui il comando in base alla scelta
 case "$selected_option" in
     "$logout")
-        i3-msg exit
+       mmsg dispatch quit
         ;;
     "$reboot")
         systemctl reboot

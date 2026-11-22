@@ -1,0 +1,48 @@
+/* Make the full-screen Waybar container completely invisible */
+window#waybar {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Style ONLY the module box container on the right */
+.modules-right {
+    background: #1e1e2e;
+    border-radius: 12px;
+    border: 2px solid #89b4fa;
+    padding: 4px 12px;
+}
+
+#pulseaudio,
+#backlight {
+    font-size: 16px;
+    padding: 0 6px;
+}
+
+#pulseaudio-slider,
+#backlight-slider {
+    min-width: 110px;
+}
+
+slider {
+    min-height: 12px;
+    min-width: 12px;
+    opacity: 1;
+    background-color: #f5e0dc;
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+trough {
+    min-width: 100px;
+    min-height: 10px;
+    border-radius: 5px;
+    background-color: #313244;
+    margin: 8px 4px;
+}
+
+highlight {
+    min-width: 10px;
+    border-radius: 5px;
+    background-color: #89b4fa;
+}

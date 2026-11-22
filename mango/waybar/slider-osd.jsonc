@@ -1,0 +1,40 @@
+{
+    "layer": "top",
+    "anchor": "top right",
+    
+    "margin-top": 5,        // Pulls it up closer to your top bar pills
+    "margin-right": 100,     // Shifts the box left directly under your 🎧 and 🌙 icons
+    
+    "exclusive": false,
+    "passthrough": false,
+
+    "modules-right": [
+        "pulseaudio",
+        "pulseaudio/slider",
+        "backlight",
+        "backlight/slider"
+    ],
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-icons": {
+            "default": ["🔈", "🔉", "🔊"]
+        },
+        "tooltip": false
+    },
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal"
+    },
+    "backlight": {
+        "format": "{icon}",
+        "format-icons": ["🌑", "🌘", "🌗", "🌖", "☀️"],
+        "tooltip": false
+    },
+    "backlight/slider": {
+        "min": 5,
+        "max": 100,
+        "orientation": "horizontal"
+    }
+}
