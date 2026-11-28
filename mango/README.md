@@ -1,6 +1,10 @@
 # mango-config
 my mango config
 
+<img src="/screenshots/2026-11-28_12-28.png">
+<img src="/screenshots/2026-11-28_01-39.png">
+<img src="/screenshots/swaylock-preview.png">
+
 # dependence
 ```bash
 sudo pacman -S rofi foot xdg-desktop-portal-wlr swaybg waybar wl-clip-persist cliphist wl-clipboard polkit-gnome swaync pamixer wlr-dpms sway-audio-idle-inhibit swayidle dimland brightnessctl swayosd wlr-randr grim slurp satty swaylock-effects wlogout sox
