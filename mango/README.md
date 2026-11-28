@@ -1,9 +1,9 @@
 # mango-config
 my mango config
 
-<img src="/screenshots/2026-11-28_12-28.png">
-<img src="/screenshots/2026-11-28_01-39.png">
-<img src="/screenshots/swaylock-preview.png">
+<img src="/mango/screenshots/2026-11-28_12-28.png">
+<img src="/mango/screenshots/2026-11-28_01-39.png">
+<img src="/mango/screenshots/swaylock-preview.png">
 
 # dependence
 ```bash
